@@ -14,5 +14,6 @@ public class App
         System.out.println( "通过hot-fix进行分支合并" );
         System.out.println( "通过hot-fix进行分支合并1" );
         System.out.println( "master test" );
+        System.out.println( "hot-fix test" );
     }
 }
